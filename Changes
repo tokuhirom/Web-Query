@@ -6,6 +6,7 @@ Revision history for Perl extension Web::Query
  [BUG FIXES]
 
  [DOCUMENTATION]
+ - Note that processing instructions are not kept in HTML by libxml2 2.14+.
 
  [ENHANCEMENTS]
 
@@ -15,6 +16,8 @@ Revision history for Perl extension Web::Query
 
  [MISC]
  - Move CI from Travis CI to GitHub Actions.
+ - Make t/processing-instructions.t pass with libxml2 2.14+, whose HTML
+   parser turns processing instructions into comments.
 
 1.01 2024-01-12
  [BUG FIXES]
