@@ -72,6 +72,11 @@ __END__
 Web::Query::LibXML is Web::Query subclass that overrides the _build_tree() method to use HTML::TreeBuilder::LibXML instead of HTML::TreeBuilder::XPath.
 Its a lot faster than its superclass. Use this module unless you can't install (or depend on) L<XML::LibXML> on your system.
 
+Note that since libxml2 2.14 the HTML parser follows the HTML5 tokenizer, so
+processing instructions such as C<< <?xml-stylesheet ...?> >> in an HTML
+document are parsed as comments and can no longer be found with
+C<processing-instruction()> XPath queries.
+
 =head1 FUNCTIONS
 
 =over 4
