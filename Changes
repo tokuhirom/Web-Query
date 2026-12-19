@@ -13,6 +13,9 @@ Revision history for Perl extension Web::Query
 
  [STATISTICS]
 
+ [MISC]
+ - Move CI from Travis CI to GitHub Actions.
+
 1.01 2024-01-12
  [BUG FIXES]
  - Fix tests to work with new version of HTML::TreeBuilder::LibXML. (GH#57)
