@@ -10,7 +10,7 @@ requires "LWP::UserAgent" => "0";
 requires "List::Util" => "1.44";
 requires "Scalar::Util" => "0";
 requires "parent" => "0";
-requires "perl" => "5.008005";
+requires "perl" => "5.024";
 requires "strict" => "0";
 requires "warnings" => "0";
 

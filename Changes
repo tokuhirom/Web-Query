@@ -2,6 +2,7 @@ Revision history for Perl extension Web::Query
 
 {{$NEXT}}
  [API CHANGES]
+ - Require Perl 5.24 or later (the Perl toolchain minimum).
 
  [BUG FIXES]
 
